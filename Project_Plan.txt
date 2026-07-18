@@ -1,0 +1,5 @@
+Project Plan:
+1. Requirement gathering
+2. Development
+3. Testing
+4. Deployment
